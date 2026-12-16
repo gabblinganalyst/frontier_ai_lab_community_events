@@ -1,20 +1,10 @@
 # Frontier AI Lab Community Events in Singapore
 
-Live web app: https://gabblinganalyst.github.io/frontier_ai_lab_community_events/
+Check out the events [here](https://gabblinganalyst.github.io/frontier_ai_lab_community_events/). As of this writing, the community events reflect community events over the next 8 weeks (56 days) in Singapore for the following communities: Claude Community, Codex Community, Cursor Community, and Google Developer Groups.
 
-Automated twice-daily tracker of upcoming in-person developer community events
-in Singapore (next 56 days) from Google Developer Groups, Claude Community,
-Codex Community, and Cursor Community.
+## Footnotes
 
-## Files
-
-- `index.html` — Static web application (bordered card UI, community filters,
-  share actions, and browser-side SGT regrouping)
-- `events.json` — Structured public JSON feed of upcoming events
-- `events.md` — Companion Markdown summary table
-
-## Removal or Correction Requests
-
-If you are an organizer or speaker and would like an event entry corrected or
-removed, please open an issue in this repository or email
-`gabblinganalyst@gmail.com`.
+1. The website and/or its author is not affiliated with, endorsed by, or sponsored by any of the developer communities or event organizers listed. The event information displayed on this page is collected via automated retrieval from the communities' publicly available event listing webpages (Cursor, Google Developer Groups and Luma), and the information remains the property of the organizers. The organizer's event page is the source of truth; please check it before attending.
+2. The data was most recently prepared on 2026-12-16.
+3. The data is presented on a best-effort basis, and there is no guarantee for accuracy, comprehensiveness and/or freshness.
+4. To request correction or removal of information about you and/or your organization, please open an issue on the [public GitHub repository](https://github.com/gabblinganalyst/frontier_ai_lab_community_events) or email [gabblinganalyst@gmail.com](mailto:gabblinganalyst@gmail.com).

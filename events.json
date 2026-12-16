@@ -1,5 +1,49 @@
 {
   "prepared_on": "2026-12-16",
   "window_end": "2027-02-10",
-  "events": []
+  "events": [
+    {
+      "event_key": "luma:evt-xfYp5kErIiTr78J",
+      "region": "SG",
+      "community": "Codex Community",
+      "community_event_url": "https://luma.com/codex-community",
+      "name": "Codex Community Hackathon - Singapore",
+      "hosts": [
+        "Brian Chew",
+        "Teh Kim Wee",
+        "Sherry Jiang",
+        "Zane Chee",
+        "Kaelan Wan"
+      ],
+      "dates": [
+        "2026-12-22"
+      ],
+      "start_time": "10:00",
+      "schedule": "Answer not collected due to lack of grounding and/or lack of verification.",
+      "address": "Information is shown after a user completes registration.",
+      "venue": "Information is shown after a user completes registration.",
+      "application_requirements": [
+        "Receive host's approval of application for registration",
+        "Answer 4 application questions",
+        "Accept the Terms and Conditions"
+      ],
+      "preparation_requests": "Answer not collected due to lack of grounding and/or lack of verification.",
+      "session_requests": "Answer not collected due to lack of grounding and/or lack of verification.",
+      "technologies": [
+        "AI"
+      ],
+      "target_audience": "Answer not collected due to lack of grounding and/or lack of verification.",
+      "first_date_sgt": "2026-12-22",
+      "last_date_sgt": "2026-12-22",
+      "start_time_sgt": "10:00",
+      "end_time_sgt": "19:00",
+      "registration_url": "https://luma.com/shipmas-with-codexsg",
+      "registration_status": "open",
+      "approval_required": true,
+      "cost": "free",
+      "price_text": null,
+      "area": null,
+      "lifecycle_status": "upcoming"
+    }
+  ]
 }
